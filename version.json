@@ -1,28 +1,28 @@
 {
-  "version": "1.6.3",
-  "note": "优选商城 v1.6.3 更新",
-  "published_at": "2026-12-29T16:21:08Z",
+  "version": "1.6.4",
+  "note": "优选商城 v1.6.4 更新",
+  "published_at": "2026-12-29T16:33:37Z",
   "windows": {
-    "version": "1.6.3",
-    "url": "https://github.com/09oiuy/shop-release/releases/download/v1.6.3/ShopSetup-1.6.3.exe",
-    "sha256": "19a4b5d5df868c5e0b191ae075eb689bfe30e51c05c7e71509c0825d0f56f4c5",
-    "size": 18824668,
-    "file": "ShopSetup-1.6.3.exe",
+    "version": "1.6.4",
+    "url": "https://github.com/09oiuy/shop-release/releases/download/v1.6.4/ShopSetup-1.6.4.exe",
+    "sha256": "9ebbac8c30fe892f0a7f7802807b136bd5a2d1a8fb5cf2ff0d3499538c125d6f",
+    "size": 18823026,
+    "file": "ShopSetup-1.6.4.exe",
     "force": false,
     "mirrors": [
-      "https://09oiuy.github.io/shop-release/download/ShopSetup-1.6.3.exe"
+      "https://09oiuy.github.io/shop-release/download/ShopSetup-1.6.4.exe"
     ]
   },
   "android": {
-    "version": "1.6.3",
-    "versionCode": 1630,
-    "url": "https://github.com/09oiuy/shop-release/releases/download/v1.6.3/ShopAndroid-1.6.3.apk",
-    "sha256": "dad2c1207589cfd5c9e8b6ecb0857bd5465e6424a5d5d82967283c438360a812",
+    "version": "1.6.4",
+    "versionCode": 1640,
+    "url": "https://github.com/09oiuy/shop-release/releases/download/v1.6.4/ShopAndroid-1.6.4.apk",
+    "sha256": "63d95cd479bc131943e2c44211d0c08d316b28f60b34b5d182b71640a393ca66",
     "size": 24850432,
-    "file": "ShopAndroid-1.6.3.apk",
+    "file": "ShopAndroid-1.6.4.apk",
     "force": false,
     "mirrors": [
-      "https://09oiuy.github.io/shop-release/download/ShopAndroid-1.6.3.apk"
+      "https://09oiuy.github.io/shop-release/download/ShopAndroid-1.6.4.apk"
     ]
   }
 }
