@@ -1,28 +1,28 @@
 {
-  "version": "1.6.7",
-  "note": "· 「我的」页功能全部落地：编辑资料、修改密码、收货地址增删改与默认地址，均在本地保存\n· 商品详情支持关注店铺（本地收藏），店铺主页跳转京东品牌搜索，客服跳转官网\n· 下单自动携带默认收货地址，订单状态由演示占位改为「已提交」\n· 个性化推荐与消息通知开关本机持久化，去除全部「演示版暂未开放」提示",
-  "published_at": "2026-12-30T14:14:50Z",
+  "version": "1.6.8",
+  "note": "· 彻底移除单机演示余额、钱包与充值残留，后端不再返回余额字段",
+  "published_at": "2026-12-30T14:38:30Z",
   "windows": {
-    "version": "1.6.7",
-    "url": "https://github.com/09oiuy/shop-release/releases/download/v1.6.7/ShopSetup-1.6.7.exe",
-    "sha256": "cd5a628c0de2c229427afcfa4712ff4853b34df7b09bacd28ff874c88bcb1337",
-    "size": 18839716,
-    "file": "ShopSetup-1.6.7.exe",
+    "version": "1.6.8",
+    "url": "https://github.com/09oiuy/shop-release/releases/download/v1.6.8/ShopSetup-1.6.8.exe",
+    "sha256": "1c9e3c80bde5871ce2753536dbd6a5ab51415be613592bed4b5254b9c46b79aa",
+    "size": 18840449,
+    "file": "ShopSetup-1.6.8.exe",
     "force": false,
     "mirrors": [
-      "https://09oiuy.github.io/shop-release/download/ShopSetup-1.6.7.exe"
+      "https://09oiuy.github.io/shop-release/download/ShopSetup-1.6.8.exe"
     ]
   },
   "android": {
-    "version": "1.6.7",
-    "versionCode": 1670,
-    "url": "https://github.com/09oiuy/shop-release/releases/download/v1.6.7/ShopAndroid-1.6.7.apk",
-    "sha256": "c3b421e7aa0bc9ffa1831371b707a345a967229da9754846fc11ff5480b8f6f2",
-    "size": 24850440,
-    "file": "ShopAndroid-1.6.7.apk",
+    "version": "1.6.8",
+    "versionCode": 1680,
+    "url": "https://github.com/09oiuy/shop-release/releases/download/v1.6.8/ShopAndroid-1.6.8.apk",
+    "sha256": "53e87a664d528145954553b1e4b0147569ef8e7dd917b418382ad8fcd13124f4",
+    "size": 24850432,
+    "file": "ShopAndroid-1.6.8.apk",
     "force": false,
     "mirrors": [
-      "https://09oiuy.github.io/shop-release/download/ShopAndroid-1.6.7.apk"
+      "https://09oiuy.github.io/shop-release/download/ShopAndroid-1.6.8.apk"
     ]
   }
 }
