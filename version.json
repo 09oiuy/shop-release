@@ -1,28 +1,28 @@
 {
-  "version": "1.7.0",
-  "note": "· 扩充笔记本、台式机、手机商品：收录 2019 年及以上主流品牌型号，全新与二手同步上架\n· 修复不同商品共用同一张主图的问题，每件商品独立配图，型号与图一一对应\n· 二手专区仅保留手机、笔记本、台式机等数码商品，不再收录女装与鞋子\n· 底部「二手」入口由回收图标改为「二手」文字标识\n· 品牌与型号搜索精准命中，点击搜索即可筛选对应商品",
-  "published_at": "2026-12-30T15:32:34Z",
+  "version": "1.7.1",
+  "note": "· 新增「关于应用」独立弹窗：品牌标识、当前版本、简介、完整更新日志与官方网站入口\n· 检查更新升级为三态提示：已是最新、发现新版本、检查失败可重试；可手动跳过某版本不再自动弹出\n· 桌面端与安卓端启动后自动静默检查新版本，有更新且未被跳过才弹窗提醒\n· 未登录也可在「我的」页查看关于应用并手动检查更新\n· 更新清单支持镜像源回退、显示安装包大小并校验，下载失败自动切换备用源",
+  "published_at": "2026-12-30T15:54:49Z",
   "windows": {
-    "version": "1.7.0",
-    "url": "https://github.com/09oiuy/shop-release/releases/download/v1.7.0/ShopSetup-1.7.0.exe",
-    "sha256": "ec2c4404bcb470f35255157dcfd57204efb992cdb7c1650183cf86b6ca3211a0",
-    "size": 18526364,
-    "file": "ShopSetup-1.7.0.exe",
+    "version": "1.7.1",
+    "url": "https://github.com/09oiuy/shop-release/releases/download/v1.7.1/ShopSetup-1.7.1.exe",
+    "sha256": "249257b758a08ea58662856e2407a993a12fb15535457c64ea007c511594aaf2",
+    "size": 18537118,
+    "file": "ShopSetup-1.7.1.exe",
     "force": false,
     "mirrors": [
-      "https://09oiuy.github.io/shop-release/download/ShopSetup-1.7.0.exe"
+      "https://09oiuy.github.io/shop-release/download/ShopSetup-1.7.1.exe"
     ]
   },
   "android": {
-    "version": "1.7.0",
-    "versionCode": 1700,
-    "url": "https://github.com/09oiuy/shop-release/releases/download/v1.7.0/ShopAndroid-1.7.0.apk",
-    "sha256": "c636d26a06d430cbf36a908c61fede5185eb79dcb4d2fa62b6a1fc3d23ac4642",
-    "size": 28113033,
-    "file": "ShopAndroid-1.7.0.apk",
+    "version": "1.7.1",
+    "versionCode": 1710,
+    "url": "https://github.com/09oiuy/shop-release/releases/download/v1.7.1/ShopAndroid-1.7.1.apk",
+    "sha256": "09aeccda4feb91434b578b19a37fb7f9bc69835b89f0aa5ec7af775ec2152118",
+    "size": 25014276,
+    "file": "ShopAndroid-1.7.1.apk",
     "force": false,
     "mirrors": [
-      "https://09oiuy.github.io/shop-release/download/ShopAndroid-1.7.0.apk"
+      "https://09oiuy.github.io/shop-release/download/ShopAndroid-1.7.1.apk"
     ]
   }
 }
