@@ -18,7 +18,7 @@
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
   "name": "优选商城",
-  "softwareVersion": "1.7.1",
+  "softwareVersion": "1.7.2",
   "author": {"@type": "Person", "name": "王小军"},
   "operatingSystem": "Windows, Android",
   "applicationCategory": "ShoppingApplication",
@@ -112,14 +112,14 @@ code{background:#f0f2f8;padding:1px 6px;border-radius:6px;font-size:13px}
 <section class="hero" style="padding-top:56px">
   <div class="wrap hero-grid">
     <div>
-      <span class="badge">v1.7.1 已发布 · 电脑 + 安卓双端 · <span class="tag-free">完全免费</span></span>
+      <span class="badge">v1.7.2 已发布 · 电脑 + 安卓双端 · <span class="tag-free">完全免费</span></span>
       <h1>数码、女装、鞋子，<br>一站浏览选购</h1>
       <p class="lead">手机、笔记本、台式机等数码商品与女装、鞋子分类浏览，品牌、成色、内存硬盘可筛选；独立二手数码优品专区，验机说明与成色标注清晰透明。支持搜索、收藏、购物车与 AI 导购，点击商品跳转京东购买。数据保存在本机，无需注册即可使用。</p>
       <div class="cta-row">
         <a class="btn btn-primary" id="btn-win" href="https://github.com/09oiuy/shop-release/releases/latest" target="_blank" rel="noopener">⬇ 下载 Windows 电脑版</a>
         <a class="btn btn-green" id="btn-apk" href="https://github.com/09oiuy/shop-release/releases/latest" target="_blank" rel="noopener">⬇ 下载安卓 APK 版</a>
       </div>
-      <p class="meta">当前最新版本：<b id="latest-ver">v1.7.1</b>　·　电脑安装包约 17.7 MB　·　安卓 APK 约 23.9 MB　·　作者：王小军</p>
+      <p class="meta">当前最新版本：<b id="latest-ver">v1.7.2</b>　·　电脑安装包约 17.7 MB　·　安卓 APK 约 23.9 MB　·　作者：王小军</p>
       <p class="meta" style="margin-top:6px">若按钮未自动匹配文件，可进入 <a href="https://github.com/09oiuy/shop-release/releases/latest" target="_blank" rel="noopener">最新发布页</a> 手动选择安装包。</p>
     </div>
     <div class="hero-card" id="download">
@@ -166,7 +166,16 @@ code{background:#f0f2f8;padding:1px 6px;border-radius:6px;font-size:13px}
     <p class="sec-sub">持续迭代中，以下为近期版本</p>
     <div class="versions">
       <div class="ver">
-        <div class="ver-head"><span class="ver-num">v1.7.1</span><span class="ver-date">2026-12-30</span><span class="pill">最新</span></div>
+        <div class="ver-head"><span class="ver-num">v1.7.2</span><span class="ver-date">2026-12-31</span><span class="pill">最新</span></div>
+        <ul>
+          <li>安卓端应用内更新改用系统下载管理器直接拉取安装包，完成后弹出系统安装器，绕过浏览器对 APK 的拦截。</li>
+          <li>更新清单增加多源回退：官方直链、官网镜像、仓库备份依次尝试，弱网下单条不通自动切换。</li>
+          <li>官网下载页补充浏览器拦截、文件未开始下载时的保留操作指引与安卓未知来源说明。</li>
+          <li>修复安卓端点更新跳转浏览器、安装包被拦截导致无法下载的问题。</li>
+        </ul>
+      </div>
+      <div class="ver">
+        <div class="ver-head"><span class="ver-num">v1.7.1</span><span class="ver-date">2026-12-30</span></div>
         <ul>
           <li>新增「关于应用」独立弹窗：品牌标识、当前版本、简介、完整更新日志与官方网站入口。</li>
           <li>检查更新升级为三态提示：已是最新、发现新版本、检查失败可重试；可手动跳过某版本不再自动弹出。</li>
@@ -252,12 +261,16 @@ code{background:#f0f2f8;padding:1px 6px;border-radius:6px;font-size:13px}
         <p>完全免费，浏览、筛选、收藏与购物车等功能均可离线使用，免登录本地账号。仅在使用 AI 导购、跳转京东购买或检查更新时需要联网。</p>
       </details>
       <details>
+        <summary>点下载后浏览器提示“不安全/已拦截”或没开始下载？</summary>
+        <p>本软件为个人免费作品，未购买商业代码签名证书，浏览器可能把 exe/apk 标记为风险文件。电脑端：打开浏览器右上角“下载记录”，在该安装包上点“保留 / 仍要下载”即可继续；手机端：更推荐在已安装的 App 内走「我的 → 检查更新」，由系统下载管理器直接下载并弹出安装，不经过浏览器拦截。若官方直链打不开，可点旁边的“备用镜像下载”。</p>
+      </details>
+      <details>
         <summary>电脑安装时提示“Windows 已保护你的电脑”怎么办？</summary>
         <p>安装包未购买商业代码签名证书，Windows SmartScreen 会对个人发布的新程序显示未知发布者提示。点击“更多信息”→“仍要运行”即可，安装包来自本页对应的 GitHub 官方发布仓库。</p>
       </details>
       <details>
         <summary>安卓安装时提示“未知来源应用”怎么办？</summary>
-        <p>在系统设置中允许当前浏览器或文件管理器“安装未知应用”，再继续安装。覆盖升级请始终使用同一发布签名，否则可能无法安装或影响本机数据。</p>
+        <p>已安装的版本请优先在 App 内「我的 → 检查更新」升级，会由系统下载管理器直接拉取安装包并弹出安装；若在浏览器中下载，首次需在系统设置中允许当前浏览器或文件管理器“安装未知应用”，并在浏览器下载记录里确认保留 APK。覆盖升级请始终使用同一发布签名，否则可能无法安装或影响本机数据。</p>
       </details>
       <details>
         <summary>购买流程是怎样的？应用内会扣款吗？</summary>
@@ -290,7 +303,7 @@ code{background:#f0f2f8;padding:1px 6px;border-radius:6px;font-size:13px}
 <script>
 (function(){
   var FALLBACK = 'https://github.com/09oiuy/shop-release/releases/latest';
-  var VER = '1.7.1';
+  var VER = '1.7.2';
   function setHref(id, url){ var el=document.getElementById(id); if(el && url){ el.href=url; } }
   function setMirror(id, url){
     var el=document.getElementById(id);
