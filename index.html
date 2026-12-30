@@ -18,7 +18,7 @@
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
   "name": "优选商城",
-  "softwareVersion": "1.6.8",
+  "softwareVersion": "1.7.0",
   "author": {"@type": "Person", "name": "王小军"},
   "operatingSystem": "Windows, Android",
   "applicationCategory": "ShoppingApplication",
@@ -112,14 +112,14 @@ code{background:#f0f2f8;padding:1px 6px;border-radius:6px;font-size:13px}
 <section class="hero" style="padding-top:56px">
   <div class="wrap hero-grid">
     <div>
-      <span class="badge">v1.6.8 已发布 · 电脑 + 安卓双端 · <span class="tag-free">完全免费</span></span>
+      <span class="badge">v1.7.0 已发布 · 电脑 + 安卓双端 · <span class="tag-free">完全免费</span></span>
       <h1>数码、女装、鞋子，<br>一站浏览选购</h1>
       <p class="lead">手机、笔记本、台式机等数码商品与女装、鞋子分类浏览，品牌、成色、内存硬盘可筛选；独立二手数码优品专区，验机说明与成色标注清晰透明。支持搜索、收藏、购物车与 AI 导购，点击商品跳转京东购买。数据保存在本机，无需注册即可使用。</p>
       <div class="cta-row">
         <a class="btn btn-primary" id="btn-win" href="https://github.com/09oiuy/shop-release/releases/latest" target="_blank" rel="noopener">⬇ 下载 Windows 电脑版</a>
         <a class="btn btn-green" id="btn-apk" href="https://github.com/09oiuy/shop-release/releases/latest" target="_blank" rel="noopener">⬇ 下载安卓 APK 版</a>
       </div>
-      <p class="meta">当前最新版本：<b id="latest-ver">v1.6.8</b>　·　电脑安装包约 18.0 MB　·　安卓 APK 约 23.7 MB　·　作者：王小军</p>
+      <p class="meta">当前最新版本：<b id="latest-ver">v1.7.0</b>　·　电脑安装包约 17.7 MB　·　安卓 APK 约 23.9 MB　·　作者：王小军</p>
       <p class="meta" style="margin-top:6px">若按钮未自动匹配文件，可进入 <a href="https://github.com/09oiuy/shop-release/releases/latest" target="_blank" rel="noopener">最新发布页</a> 手动选择安装包。</p>
     </div>
     <div class="hero-card" id="download">
@@ -166,7 +166,16 @@ code{background:#f0f2f8;padding:1px 6px;border-radius:6px;font-size:13px}
     <p class="sec-sub">持续迭代中，以下为近期版本</p>
     <div class="versions">
       <div class="ver">
-        <div class="ver-head"><span class="ver-num">v1.6.8</span><span class="ver-date">2026-12-30</span><span class="pill">最新</span></div>
+        <div class="ver-head"><span class="ver-num">v1.7.0</span><span class="ver-date">2026-12-30</span><span class="pill">最新</span></div>
+        <ul>
+          <li>扩充笔记本、台式机、手机商品：收录 2019 年及以上主流品牌型号，全新与二手同步上架。</li>
+          <li>修复不同商品共用同一张主图的问题，每件商品独立配图，型号与图一一对应。</li>
+          <li>二手专区仅保留手机、笔记本、台式机等数码商品，不再收录女装与鞋子。</li>
+          <li>底部「二手」入口由回收图标改为「二手」文字标识；品牌与型号搜索精准命中。</li>
+        </ul>
+      </div>
+      <div class="ver">
+        <div class="ver-head"><span class="ver-num">v1.6.8</span><span class="ver-date">2026-12-30</span></div>
         <ul>
           <li>彻底移除单机演示余额、钱包与充值残留，后端不再返回余额字段。</li>
         </ul>
@@ -272,7 +281,7 @@ code{background:#f0f2f8;padding:1px 6px;border-radius:6px;font-size:13px}
 <script>
 (function(){
   var FALLBACK = 'https://github.com/09oiuy/shop-release/releases/latest';
-  var VER = '1.6.8';
+  var VER = '1.7.0';
   function setHref(id, url){ var el=document.getElementById(id); if(el && url){ el.href=url; } }
   function setMirror(id, url){
     var el=document.getElementById(id);
