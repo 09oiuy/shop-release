@@ -1,28 +1,28 @@
 {
-  "version": "1.6.6",
-  "note": "· 登录状态持久化保存，重启或重新打开应用后自动保持登录，无需每次重新登录\n· 登录弹窗调整为仿京东居中样式，增加标题与全宽主按钮\n· 「我的」页精简：去掉钱包、白条、备用现金、黄金、演示余额与充值入口，仅保留收藏与订单\n· 底部导航「二手」图标缩小，统一为 emoji 图标\n· 新增应用内检查更新：弹窗展示本次更新说明，Windows 桌面端下载后静默升级",
-  "published_at": "2026-12-30T13:55:59Z",
+  "version": "1.6.7",
+  "note": "· 「我的」页功能全部落地：编辑资料、修改密码、收货地址增删改与默认地址，均在本地保存\n· 商品详情支持关注店铺（本地收藏），店铺主页跳转京东品牌搜索，客服跳转官网\n· 下单自动携带默认收货地址，订单状态由演示占位改为「已提交」\n· 个性化推荐与消息通知开关本机持久化，去除全部「演示版暂未开放」提示",
+  "published_at": "2026-12-30T14:14:50Z",
   "windows": {
-    "version": "1.6.6",
-    "url": "https://github.com/09oiuy/shop-release/releases/download/v1.6.6/ShopSetup-1.6.6.exe",
-    "sha256": "9e8b47716476bd712f3c4ec0fcd8510b4f458a58bcb156e5b971f36c4df5adb8",
-    "size": 18833824,
-    "file": "ShopSetup-1.6.6.exe",
+    "version": "1.6.7",
+    "url": "https://github.com/09oiuy/shop-release/releases/download/v1.6.7/ShopSetup-1.6.7.exe",
+    "sha256": "cd5a628c0de2c229427afcfa4712ff4853b34df7b09bacd28ff874c88bcb1337",
+    "size": 18839716,
+    "file": "ShopSetup-1.6.7.exe",
     "force": false,
     "mirrors": [
-      "https://09oiuy.github.io/shop-release/download/ShopSetup-1.6.6.exe"
+      "https://09oiuy.github.io/shop-release/download/ShopSetup-1.6.7.exe"
     ]
   },
   "android": {
-    "version": "1.6.6",
-    "versionCode": 1660,
-    "url": "https://github.com/09oiuy/shop-release/releases/download/v1.6.6/ShopAndroid-1.6.6.apk",
-    "sha256": "6f91bc431f015949be0cd496cb3abc22858800281c04d91de8ab7a070414e237",
-    "size": 24850432,
-    "file": "ShopAndroid-1.6.6.apk",
+    "version": "1.6.7",
+    "versionCode": 1670,
+    "url": "https://github.com/09oiuy/shop-release/releases/download/v1.6.7/ShopAndroid-1.6.7.apk",
+    "sha256": "c3b421e7aa0bc9ffa1831371b707a345a967229da9754846fc11ff5480b8f6f2",
+    "size": 24850440,
+    "file": "ShopAndroid-1.6.7.apk",
     "force": false,
     "mirrors": [
-      "https://09oiuy.github.io/shop-release/download/ShopAndroid-1.6.6.apk"
+      "https://09oiuy.github.io/shop-release/download/ShopAndroid-1.6.7.apk"
     ]
   }
 }
