@@ -1,28 +1,28 @@
 {
-  "version": "1.7.6",
-  "note": "· 新版本检测到后启动即自动弹窗提示更新，不再被“跳过此版本”记忆拦截，每次启动有新版都会主动提醒\n· 更新弹窗移除“跳过此版本”按钮，并清除历史已跳过的版本记录，避免误点后不再收到更新提醒",
-  "published_at": "2026-12-31T16:09:09Z",
+  "version": "1.7.7",
+  "note": "· 手机安卓端更新改为应用内闭环：下载不在系统通知栏留下通知，下载进度在更新弹窗内实时显示\n· 下载完成后在弹窗内点击“立即安装”覆盖安装并重启，不再依赖通知栏操作",
+  "published_at": "2026-12-31T16:39:05Z",
   "windows": {
-    "version": "1.7.6",
-    "url": "https://github.com/09oiuy/shop-release/releases/download/v1.7.6/ShopSetup-1.7.6.exe",
-    "sha256": "771d45923104158a738731ebfc5e6045c0f18be19dd437266ebc98624bb8b499",
-    "size": 20686164,
-    "file": "ShopSetup-1.7.6.exe",
+    "version": "1.7.7",
+    "url": "https://github.com/09oiuy/shop-release/releases/download/v1.7.7/ShopSetup-1.7.7.exe",
+    "sha256": "bffa21bdf5afa0cac10c78924f7e19368d1af90148c79afdf7c00e2f57eb933b",
+    "size": 20691332,
+    "file": "ShopSetup-1.7.7.exe",
     "force": false,
     "mirrors": [
-      "https://09oiuy.github.io/shop-release/download/ShopSetup-1.7.6.exe"
+      "https://09oiuy.github.io/shop-release/download/ShopSetup-1.7.7.exe"
     ]
   },
   "android": {
-    "version": "1.7.6",
-    "versionCode": 1760,
-    "url": "https://github.com/09oiuy/shop-release/releases/download/v1.7.6/ShopAndroid-1.7.6.apk",
-    "sha256": "2c76181bf8b6ff82e1856dbebde894780a1c17cbaf0af7c848d7232c4f8cc2ab",
-    "size": 26685548,
-    "file": "ShopAndroid-1.7.6.apk",
+    "version": "1.7.7",
+    "versionCode": 1761,
+    "url": "https://github.com/09oiuy/shop-release/releases/download/v1.7.7/ShopAndroid-1.7.7.apk",
+    "sha256": "60eda64db900564472d96160ec229c65cb42e4db4ccc3d49dc0cb28d6711e679",
+    "size": 26685596,
+    "file": "ShopAndroid-1.7.7.apk",
     "force": false,
     "mirrors": [
-      "https://09oiuy.github.io/shop-release/download/ShopAndroid-1.7.6.apk"
+      "https://09oiuy.github.io/shop-release/download/ShopAndroid-1.7.7.apk"
     ]
   }
 }
