@@ -18,7 +18,7 @@
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
   "name": "优选商城",
-  "softwareVersion": "1.7.5",
+  "softwareVersion": "1.7.6",
   "author": {"@type": "Person", "name": "王小军"},
   "operatingSystem": "Windows, Android",
   "applicationCategory": "ShoppingApplication",
@@ -112,14 +112,14 @@ code{background:#f0f2f8;padding:1px 6px;border-radius:6px;font-size:13px}
 <section class="hero" style="padding-top:56px">
   <div class="wrap hero-grid">
     <div>
-      <span class="badge">v1.7.5 已发布 · 电脑 + 安卓双端 · <span class="tag-free">完全免费</span></span>
+      <span class="badge">v1.7.6 已发布 · 电脑 + 安卓双端 · <span class="tag-free">完全免费</span></span>
       <h1>数码、女装、鞋子，<br>一站浏览选购</h1>
       <p class="lead">手机、笔记本、台式机等数码商品与女装、鞋子分类浏览，品牌、成色、内存硬盘可筛选；独立二手数码优品专区，验机说明与成色标注清晰透明。支持搜索、收藏、购物车与 AI 导购，点击商品跳转京东购买。数据保存在本机，无需注册即可使用。</p>
       <div class="cta-row">
         <a class="btn btn-primary" id="btn-win" href="https://github.com/09oiuy/shop-release/releases/latest" target="_blank" rel="noopener">⬇ 下载 Windows 电脑版</a>
         <a class="btn btn-green" id="btn-apk" href="https://github.com/09oiuy/shop-release/releases/latest" target="_blank" rel="noopener">⬇ 下载安卓 APK 版</a>
       </div>
-      <p class="meta">当前最新版本：<b id="latest-ver">v1.7.5</b>　·　电脑安装包约 19.7 MB　·　安卓 APK 约 25.5 MB　·　作者：王小军</p>
+      <p class="meta">当前最新版本：<b id="latest-ver">v1.7.6</b>　·　电脑安装包约 19.7 MB　·　安卓 APK 约 25.5 MB　·　作者：王小军</p>
       <p class="meta" style="margin-top:6px">若按钮未自动匹配文件，可进入 <a href="https://github.com/09oiuy/shop-release/releases/latest" target="_blank" rel="noopener">最新发布页</a> 手动选择安装包。</p>
     </div>
     <div class="hero-card" id="download">
@@ -166,7 +166,14 @@ code{background:#f0f2f8;padding:1px 6px;border-radius:6px;font-size:13px}
     <p class="sec-sub">持续迭代中，以下为近期版本</p>
     <div class="versions">
       <div class="ver">
-        <div class="ver-head"><span class="ver-num">v1.7.5</span><span class="ver-date">2026-12-31</span><span class="pill">最新</span></div>
+        <div class="ver-head"><span class="ver-num">v1.7.6</span><span class="ver-date">2027-01-01</span><span class="pill">最新</span></div>
+        <ul>
+          <li>新版本检测到后启动即自动弹窗提示更新，不再被“跳过此版本”记忆拦截，每次启动有新版都会主动提醒。</li>
+          <li>更新弹窗移除“跳过此版本”按钮，并清除历史已跳过的版本记录，避免误点后不再收到更新提醒。</li>
+        </ul>
+      </div>
+      <div class="ver">
+        <div class="ver-head"><span class="ver-num">v1.7.5</span><span class="ver-date">2026-12-31</span></div>
         <ul>
           <li>修复品牌、分类筛选与关键词搜索相互叠加导致搜不到商品的问题：输入关键词自动清空残留品牌，点品牌/分类自动清空搜索词。</li>
           <li>新增一批手机、游戏本、台式主机、显卡真实实拍主图，降低不同型号共用同一张图的重复配图问题。</li>
@@ -330,7 +337,7 @@ code{background:#f0f2f8;padding:1px 6px;border-radius:6px;font-size:13px}
 <script>
 (function(){
   var FALLBACK = 'https://github.com/09oiuy/shop-release/releases/latest';
-  var VER = '1.7.5';
+  var VER = '1.7.6';
   function setHref(id, url){ var el=document.getElementById(id); if(el && url){ el.href=url; } }
   function setMirror(id, url){
     var el=document.getElementById(id);
