@@ -1,28 +1,28 @@
 {
-  "version": "1.7.2",
-  "note": "· 安卓端应用内更新改用系统下载管理器直接拉取安装包，完成后弹出系统安装器，绕过浏览器对 APK 的拦截\n· 更新清单增加多源回退：官方直链、官网镜像、仓库备份依次尝试，弱网下单条不通自动切换\n· 官网下载页补充浏览器提示拦截、文件未开始下载时的保留操作指引，以及安卓未知来源安装说明\n· 修复安卓端点更新跳转浏览器、安装包被拦截导致无法下载的问题",
-  "published_at": "2026-12-30T16:19:09Z",
+  "version": "1.7.3",
+  "note": "· 手机、笔记本、台式机数码主图全部更换为真实实拍图，替换原有同模板插画\n· 按品类轮转配图并按机身深浅色交错，相邻商品不重复使用同一张主图\n· 二手数码商品同步更新实拍主图，女装与鞋子原有实拍保持不变\n· 清理不再引用的旧插画资源，减小安装包体积",
+  "published_at": "2026-12-31T14:15:11Z",
   "windows": {
-    "version": "1.7.2",
-    "url": "https://github.com/09oiuy/shop-release/releases/download/v1.7.2/ShopSetup-1.7.2.exe",
-    "sha256": "b29092a27c543567d22e7c7068e7f2b33f16e28da6563d0758b3864ad5459fd4",
-    "size": 18534213,
-    "file": "ShopSetup-1.7.2.exe",
+    "version": "1.7.3",
+    "url": "https://github.com/09oiuy/shop-release/releases/download/v1.7.3/ShopSetup-1.7.3.exe",
+    "sha256": "a5f74b9937a1422e1acd66429062725dd020c715007d78dffab8de85c3865831",
+    "size": 19232486,
+    "file": "ShopSetup-1.7.3.exe",
     "force": false,
     "mirrors": [
-      "https://09oiuy.github.io/shop-release/download/ShopSetup-1.7.2.exe"
+      "https://09oiuy.github.io/shop-release/download/ShopSetup-1.7.3.exe"
     ]
   },
   "android": {
-    "version": "1.7.2",
-    "versionCode": 1720,
-    "url": "https://github.com/09oiuy/shop-release/releases/download/v1.7.2/ShopAndroid-1.7.2.apk",
-    "sha256": "e3ef5e49e7be7cd9d9668d6b1bd7f3de128ceee8ea5e4ec73af15ae7298a691b",
-    "size": 25014376,
-    "file": "ShopAndroid-1.7.2.apk",
+    "version": "1.7.3",
+    "versionCode": 1730,
+    "url": "https://github.com/09oiuy/shop-release/releases/download/v1.7.3/ShopAndroid-1.7.3.apk",
+    "sha256": "95c2811601c42b7706b78edca13e35abeecd6283219d4df9435cb4b16496e7ba",
+    "size": 25178216,
+    "file": "ShopAndroid-1.7.3.apk",
     "force": false,
     "mirrors": [
-      "https://09oiuy.github.io/shop-release/download/ShopAndroid-1.7.2.apk"
+      "https://09oiuy.github.io/shop-release/download/ShopAndroid-1.7.3.apk"
     ]
   }
 }
