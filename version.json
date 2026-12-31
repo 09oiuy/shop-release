@@ -1,28 +1,28 @@
 {
-  "version": "1.7.4",
-  "note": "· 新增「显卡」品类：覆盖 RTX 20/30/40/50 系游戏独显，华硕、微星、七彩虹、技嘉、影驰、索泰等十余个品牌，全新与二手均上架\n· 新增「内存条」品类：金士顿、芝奇、海盗船、威刚、金百达等品牌 DDR4/DDR5 套条，含频率、时序、容量与马甲参数\n· 修复手机、笔记本、台式机主图品牌串号：带品牌标识的图绑定对应品牌，游戏本与轻薄本、侧透主机与商务立式按外观分组配图\n· 显卡、内存商品使用独立实拍主图，同品牌多条在候选图内轮转，避免不同型号共用同一张图\n· 修复切换商品分类后成色筛选残留的问题，进入新品类自动恢复全部成色",
-  "published_at": "2026-12-31T14:43:36Z",
+  "version": "1.7.5",
+  "note": "· 修复品牌、分类筛选与关键词搜索相互叠加导致搜不到商品的问题：输入关键词自动清空残留品牌，点品牌/分类自动清空搜索词\n· 新增一批手机、游戏本、台式主机、显卡真实实拍主图，降低不同型号共用同一张图的重复配图问题\n· 游戏本与轻薄本、侧透游戏主机与商务立式主机按外观分组配图，相邻商品不撞图\n· 全部商品主图本地校验无缺失、无裂图，二手数码商品同步使用独立实拍主图",
+  "published_at": "2026-12-31T15:19:36Z",
   "windows": {
-    "version": "1.7.4",
-    "url": "https://github.com/09oiuy/shop-release/releases/download/v1.7.4/ShopSetup-1.7.4.exe",
-    "sha256": "df59f1702dbad7223c984ca4f078281fcc74b929216b967efb31b43890646c9f",
-    "size": 20193615,
-    "file": "ShopSetup-1.7.4.exe",
+    "version": "1.7.5",
+    "url": "https://github.com/09oiuy/shop-release/releases/download/v1.7.5/ShopSetup-1.7.5.exe",
+    "sha256": "e9846170333df66679e81e0c71784e9557d02356984fa2ac1e5e3fc06b62cd11",
+    "size": 20685606,
+    "file": "ShopSetup-1.7.5.exe",
     "force": false,
     "mirrors": [
-      "https://09oiuy.github.io/shop-release/download/ShopSetup-1.7.4.exe"
+      "https://09oiuy.github.io/shop-release/download/ShopSetup-1.7.5.exe"
     ]
   },
   "android": {
-    "version": "1.7.4",
-    "versionCode": 1740,
-    "url": "https://github.com/09oiuy/shop-release/releases/download/v1.7.4/ShopAndroid-1.7.4.apk",
-    "sha256": "fb889a7dbb57766a121c6ca9fa5dc3f0bd90bef756f3e0a8e16ab7b146dff301",
-    "size": 26144872,
-    "file": "ShopAndroid-1.7.4.apk",
+    "version": "1.7.5",
+    "versionCode": 1750,
+    "url": "https://github.com/09oiuy/shop-release/releases/download/v1.7.5/ShopAndroid-1.7.5.apk",
+    "sha256": "b1f2d6ac732eb354a1f25d2d8de1c6450ad5c57d81a17c0f0f60b56b1375a081",
+    "size": 26685544,
+    "file": "ShopAndroid-1.7.5.apk",
     "force": false,
     "mirrors": [
-      "https://09oiuy.github.io/shop-release/download/ShopAndroid-1.7.4.apk"
+      "https://09oiuy.github.io/shop-release/download/ShopAndroid-1.7.5.apk"
     ]
   }
 }
