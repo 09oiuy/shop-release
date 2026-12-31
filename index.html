@@ -18,7 +18,7 @@
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
   "name": "优选商城",
-  "softwareVersion": "1.7.2",
+  "softwareVersion": "1.7.3",
   "author": {"@type": "Person", "name": "王小军"},
   "operatingSystem": "Windows, Android",
   "applicationCategory": "ShoppingApplication",
@@ -112,14 +112,14 @@ code{background:#f0f2f8;padding:1px 6px;border-radius:6px;font-size:13px}
 <section class="hero" style="padding-top:56px">
   <div class="wrap hero-grid">
     <div>
-      <span class="badge">v1.7.2 已发布 · 电脑 + 安卓双端 · <span class="tag-free">完全免费</span></span>
+      <span class="badge">v1.7.3 已发布 · 电脑 + 安卓双端 · <span class="tag-free">完全免费</span></span>
       <h1>数码、女装、鞋子，<br>一站浏览选购</h1>
       <p class="lead">手机、笔记本、台式机等数码商品与女装、鞋子分类浏览，品牌、成色、内存硬盘可筛选；独立二手数码优品专区，验机说明与成色标注清晰透明。支持搜索、收藏、购物车与 AI 导购，点击商品跳转京东购买。数据保存在本机，无需注册即可使用。</p>
       <div class="cta-row">
         <a class="btn btn-primary" id="btn-win" href="https://github.com/09oiuy/shop-release/releases/latest" target="_blank" rel="noopener">⬇ 下载 Windows 电脑版</a>
         <a class="btn btn-green" id="btn-apk" href="https://github.com/09oiuy/shop-release/releases/latest" target="_blank" rel="noopener">⬇ 下载安卓 APK 版</a>
       </div>
-      <p class="meta">当前最新版本：<b id="latest-ver">v1.7.2</b>　·　电脑安装包约 17.7 MB　·　安卓 APK 约 23.9 MB　·　作者：王小军</p>
+      <p class="meta">当前最新版本：<b id="latest-ver">v1.7.3</b>　·　电脑安装包约 18.3 MB　·　安卓 APK 约 24.0 MB　·　作者：王小军</p>
       <p class="meta" style="margin-top:6px">若按钮未自动匹配文件，可进入 <a href="https://github.com/09oiuy/shop-release/releases/latest" target="_blank" rel="noopener">最新发布页</a> 手动选择安装包。</p>
     </div>
     <div class="hero-card" id="download">
@@ -166,7 +166,16 @@ code{background:#f0f2f8;padding:1px 6px;border-radius:6px;font-size:13px}
     <p class="sec-sub">持续迭代中，以下为近期版本</p>
     <div class="versions">
       <div class="ver">
-        <div class="ver-head"><span class="ver-num">v1.7.2</span><span class="ver-date">2026-12-31</span><span class="pill">最新</span></div>
+        <div class="ver-head"><span class="ver-num">v1.7.3</span><span class="ver-date">2026-12-31</span><span class="pill">最新</span></div>
+        <ul>
+          <li>手机、笔记本、台式机数码主图全部更换为真实实拍图，替换原有同模板插画。</li>
+          <li>按品类轮转配图并按机身深浅色交错，相邻商品不重复使用同一张主图。</li>
+          <li>二手数码商品同步更新实拍主图，女装与鞋子原有实拍保持不变。</li>
+          <li>清理不再引用的旧插画资源，减小安装包体积。</li>
+        </ul>
+      </div>
+      <div class="ver">
+        <div class="ver-head"><span class="ver-num">v1.7.2</span><span class="ver-date">2026-12-31</span></div>
         <ul>
           <li>安卓端应用内更新改用系统下载管理器直接拉取安装包，完成后弹出系统安装器，绕过浏览器对 APK 的拦截。</li>
           <li>更新清单增加多源回退：官方直链、官网镜像、仓库备份依次尝试，弱网下单条不通自动切换。</li>
@@ -303,7 +312,7 @@ code{background:#f0f2f8;padding:1px 6px;border-radius:6px;font-size:13px}
 <script>
 (function(){
   var FALLBACK = 'https://github.com/09oiuy/shop-release/releases/latest';
-  var VER = '1.7.2';
+  var VER = '1.7.3';
   function setHref(id, url){ var el=document.getElementById(id); if(el && url){ el.href=url; } }
   function setMirror(id, url){
     var el=document.getElementById(id);
